@@ -1,0 +1,33 @@
+{
+ "n": 3323,
+ "name": "Percentages Challenge Generator",
+ "function": "generates deterministic percentages challenges with score, time budget and a seed target",
+ "palette": "#fb7185",
+ "layout": "grid",
+ "port": 33230,
+ "defaults": [
+  7.0,
+  3.0,
+  10.0,
+  2.0
+ ],
+ "result": [
+  792.0,
+  300.0,
+  20.0,
+  15.0
+ ],
+ "inputs": [
+  "Seed (any number)",
+  "Difficulty (1-5)",
+  "Questions",
+  "Minutes per question"
+ ],
+ "outputs": [
+  "Seed target",
+  "Max score",
+  "Time budget (min)",
+  "Points per minute"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"38\" cy=\"38\" r=\"16\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"9\"/><circle cx=\"82\" cy=\"82\" r=\"16\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"9\"/><path d=\"M88 22 L32 98\" stroke=\"#fb7185\" stroke-width=\"9\" stroke-linecap=\"round\"/></svg>"
+}
